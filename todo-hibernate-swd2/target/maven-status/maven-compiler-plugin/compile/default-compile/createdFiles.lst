@@ -1,0 +1,8 @@
+edu/valencia/swd2/web/DeleteTodoServlet.class
+edu/valencia/swd2/repo/ToDoRepository.class
+org/example/Main.class
+edu/valencia/swd2/App.class
+edu/valencia/swd2/web/ListTodosServlet.class
+edu/valencia/swd2/web/AddTodoServlet.class
+edu/valencia/swd2/entity/ToDoItem.class
+edu/valencia/swd2/persistence/HibernateUtil.class
